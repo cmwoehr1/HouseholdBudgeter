@@ -1,0 +1,17 @@
+# Built on your Mac, not shared
+__pycache__/
+*.pyc
+.DS_Store
+Household Budgeter.app/
+app/tools/pdftext
+
+# Personal financial data must never be committed. The app keeps it in Documents/Household Budgeter,
+# outside this folder; these lines are a safety net in case any of it lands here.
+App Data/
+Import/
+Imported Files/
+*.numbers
+*.xlsx
+*.csv
+*.pdf
+budget_data*.json
